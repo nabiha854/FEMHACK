@@ -1,0 +1,144 @@
+/* ================= GLOBAL ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #eef2f7, #f9fbfd);
+  min-height: 100vh;
+  color: #2c3e50;
+}
+
+/* ================= COMMON ================= */
+.hidden {
+  display: none;
+}
+
+.container {
+  max-width: 820px;
+}
+
+/* ================= CARD ================= */
+.card {
+  background: #ffffff;
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* ================= HEADINGS ================= */
+h3, h4 {
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  color: #1f2933;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* ================= FORMS ================= */
+input,
+textarea {
+  border-radius: 10px !important;
+  border: 1px solid #dce3ed;
+  padding: 10px 12px;
+  font-size: 15px;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 0.15rem rgba(37, 99, 235, 0.2);
+}
+
+textarea {
+  resize: none;
+  height: 100px;
+}
+
+/* ================= BUTTONS ================= */
+button {
+  border-radius: 10px !important;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  border: none;
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #16a34a, #15803d);
+  border: none;
+}
+
+.btn-secondary {
+  background: linear-gradient(135deg, #64748b, #475569);
+  border: none;
+}
+
+.btn-danger {
+  background: linear-gradient(135deg, #dc2626, #991b1b);
+  border: none;
+}
+
+.btn:hover {
+  opacity: 0.95;
+}
+
+/* ================= DASHBOARD ================= */
+#dashboard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+/* ================= RESUME LIST ================= */
+#resumeList .card {
+  padding: 18px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#resumeList .card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+#resumeList h5 {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+#resumeList p {
+  color: #475569;
+  font-size: 14px;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 576px) {
+  #dashboard {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  button {
+    width: 100%;
+  }
+}
